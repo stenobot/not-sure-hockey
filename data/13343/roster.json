@@ -47,6 +47,10 @@
       "group": "players"
     },
     {
+      "name": "Monell Schroeder",
+      "group": "players"
+    },
+    {
       "name": "Phantasia Jendro",
       "group": "players"
     },
@@ -69,10 +73,6 @@
     {
       "name": "Nicole Alipio",
       "group": "goalies"
-    },
-    {
-      "name": "Ben Savage",
-      "group": "spares"
     },
     {
       "name": "Brad Carmichael",
@@ -103,14 +103,10 @@
       "group": "spares"
     },
     {
-      "name": "Monell Schroeder",
-      "group": "spares"
-    },
-    {
       "name": "Nate Tarampi",
       "group": "spares"
     }
   ],
   "source": "https://www.benchapp.com/roster?teamId=885515&seasonId=531263",
-  "updated": "2026-11-24T18:23:08.596Z"
+  "updated": "2026-12-05T21:58:14.464Z"
 }

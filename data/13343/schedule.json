@@ -3,7 +3,7 @@
   "teamId": "13343",
   "season": "Kraken Hockey League Fall/Winter 26/27",
   "source": "https://krakenhockeyleague.com/team/13343/schedule",
-  "updated": "2026-11-24T18:21:49.558Z",
+  "updated": "2026-12-05T21:56:55.613Z",
   "games": [
     {
       "num": 1,
@@ -187,13 +187,13 @@
       "homeAway": "AWAY",
       "opponent": "Seattle Freeze",
       "opponentUrl": "https://krakenhockeyleague.com/team/8124/home",
-      "result": null,
-      "score": null,
-      "teamScore": null,
-      "oppScore": null,
-      "status": "Preview",
-      "gameId": "57612",
-      "gameUrl": "https://krakenhockeyleague.com/game/57612/preview"
+      "result": "L",
+      "score": "6 - 5",
+      "teamScore": 5,
+      "oppScore": 6,
+      "status": null,
+      "gameId": null,
+      "gameUrl": null
     },
     {
       "num": 11,

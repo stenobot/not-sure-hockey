@@ -3,7 +3,7 @@
   "teamId": "9572",
   "season": "Kraken Hockey League Fall/Winter 26/27",
   "source": "https://krakenhockeyleague.com/team/9572/home",
-  "updated": "2026-11-24T18:21:54.520Z",
+  "updated": "2026-12-05T21:57:01.874Z",
   "categories": [
     {
       "key": "goals",
@@ -22,7 +22,7 @@
         {
           "number": "14",
           "name": "Kevin Schnablegger",
-          "value": "4"
+          "value": "5"
         }
       ]
     },
@@ -41,9 +41,9 @@
           "value": "7"
         },
         {
-          "number": "93",
-          "name": "Matt Mrozinski",
-          "value": "5"
+          "number": "91",
+          "name": "Sooyeol Lee",
+          "value": "6"
         }
       ]
     },
@@ -64,7 +64,7 @@
         {
           "number": "14",
           "name": "Kevin Schnablegger",
-          "value": "11"
+          "value": "12"
         }
       ]
     },
@@ -73,13 +73,13 @@
       "label": "PPG",
       "leaders": [
         {
-          "number": "14",
-          "name": "Kevin Schnablegger",
-          "value": "2.20"
-        },
-        {
           "number": "66",
           "name": "Shaina Johl",
+          "value": "2.00"
+        },
+        {
+          "number": "14",
+          "name": "Kevin Schnablegger",
           "value": "2.00"
         },
         {
@@ -106,7 +106,7 @@
         {
           "number": "5",
           "name": "Paul Poirier",
-          "value": "7.83"
+          "value": "7.29"
         }
       ]
     },
@@ -127,7 +127,7 @@
         {
           "number": "5",
           "name": "Paul Poirier",
-          "value": "47"
+          "value": "51"
         }
       ]
     },
@@ -148,7 +148,7 @@
         {
           "number": "5",
           "name": "Paul Poirier",
-          "value": "76.3%"
+          "value": "77.3%"
         }
       ]
     }

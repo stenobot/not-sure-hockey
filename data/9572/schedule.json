@@ -3,7 +3,7 @@
   "teamId": "9572",
   "season": "Kraken Hockey League Fall/Winter 26/27",
   "source": "https://krakenhockeyleague.com/team/9572/schedule",
-  "updated": "2026-11-24T18:21:49.765Z",
+  "updated": "2026-12-05T21:56:56.028Z",
   "games": [
     {
       "num": 1,
@@ -187,13 +187,13 @@
       "homeAway": "AWAY",
       "opponent": "Yetis",
       "opponentUrl": "https://krakenhockeyleague.com/team/8115/home",
-      "result": null,
-      "score": null,
-      "teamScore": null,
-      "oppScore": null,
-      "status": "Preview",
+      "result": "L",
+      "score": "4 - 1",
+      "teamScore": 1,
+      "oppScore": 4,
+      "status": "Final",
       "gameId": "57638",
-      "gameUrl": "https://krakenhockeyleague.com/game/57638/preview"
+      "gameUrl": "https://krakenhockeyleague.com/game/57638/summary"
     },
     {
       "num": 11,
